@@ -6,8 +6,9 @@ An interactive Excel dashboard project analysing e-commerce supply chain operati
 
 ## 📊 Excel Dashboard
 
-**Download Excel Workbook:**  
-[Click here to view/download the Excel Dashboard](https://docs.google.com/spreadsheets/d/1EB4sn2lhtiOCHdPzly0818T7lU2tlnKv/edit?usp=drive_link&ouid=113073684840403773887&rtpof=true&sd=true)
+**Download Excel Workbook:**
+
+[Click here to download the Excel Dashboard](https://drive.google.com/uc?export=download&id=1EB4sn2lhtiOCHdPzly0818T7lU2tlnKv)
 
 ## Project Overview
 
